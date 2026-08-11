@@ -1,0 +1,205 @@
+[
+  {
+    "id": "R01",
+    "query": "quiet place in Guwahati for my elderly parents",
+    "args": {
+      "city": "Guwahati"
+    },
+    "expect_archetype": "quiet_heritage"
+  },
+  {
+    "id": "R02",
+    "query": "cheap bed in Guwahati, travelling solo",
+    "args": {
+      "city": "Guwahati",
+      "budget_max_inr": 1500
+    },
+    "expect_archetype": "backpacker"
+  },
+  {
+    "id": "R03",
+    "query": "somewhere near the forest in Kaziranga for a safari",
+    "args": {
+      "city": "Kaziranga"
+    },
+    "expect_archetype": "wildlife_lodge"
+  },
+  {
+    "id": "R04",
+    "query": "work trip to Jorhat, need a desk and good wifi",
+    "args": {
+      "city": "Jorhat"
+    },
+    "expect_archetype": "central_business"
+  },
+  {
+    "id": "R05",
+    "query": "anniversary trip with a river view",
+    "args": {
+      "city": "Guwahati"
+    },
+    "expect_archetype": "riverside"
+  },
+  {
+    "id": "R06",
+    "query": "family of four visiting Guwahati, need space",
+    "args": {
+      "city": "Guwahati"
+    },
+    "expect_archetype": "family"
+  },
+  {
+    "id": "R07",
+    "query": "old family home feel in Majuli",
+    "args": {
+      "city": "Majuli"
+    },
+    "expect_archetype": "quiet_heritage"
+  },
+  {
+    "id": "R08",
+    "query": "backpacking through Majuli on a shoestring",
+    "args": {
+      "city": "Majuli",
+      "budget_max_inr": 1200
+    },
+    "expect_archetype": "backpacker"
+  },
+  {
+    "id": "R09",
+    "query": "business stay in Sivasagar near the market",
+    "args": {
+      "city": "Sivasagar"
+    },
+    "expect_archetype": "central_business"
+  },
+  {
+    "id": "R10",
+    "query": "somewhere on the water in Tezpur",
+    "args": {
+      "city": "Tezpur"
+    },
+    "expect_archetype": "riverside"
+  },
+  {
+    "id": "R11",
+    "query": "taking the kids to Kaziranga, need room to spread out",
+    "args": {
+      "city": "Kaziranga"
+    },
+    "expect_archetype": "family"
+  },
+  {
+    "id": "R12",
+    "query": "off the grid near the park, early safari pickup",
+    "args": {
+      "city": "Kaziranga"
+    },
+    "expect_archetype": "wildlife_lodge"
+  },
+  {
+    "id": "R13",
+    "query": "heritage stay in Jorhat, nothing noisy",
+    "args": {
+      "city": "Jorhat"
+    },
+    "expect_archetype": "quiet_heritage"
+  },
+  {
+    "id": "R14",
+    "query": "cheap and central in Sivasagar for one night",
+    "args": {
+      "city": "Sivasagar",
+      "budget_max_inr": 3500
+    },
+    "expect_archetype": "central_business"
+  },
+  {
+    "id": "R15",
+    "query": "family trip to Jorhat with my parents and kids",
+    "args": {
+      "city": "Jorhat"
+    },
+    "expect_archetype": "family"
+  },
+  {
+    "id": "R16",
+    "query": "anniversary, want it to be romantic but also see the city",
+    "args": {
+      "city": "Guwahati"
+    },
+    "expect_archetype": "riverside"
+  },
+  {
+    "id": "R17",
+    "query": "quick work visit, need a quiet room",
+    "args": {
+      "city": "Guwahati"
+    },
+    "expect_archetype": "central_business"
+  },
+  {
+    "id": "R18",
+    "query": "elderly parents want to stay by the market",
+    "args": {
+      "city": "Jorhat"
+    },
+    "expect_archetype": "family"
+  },
+  {
+    "id": "R19",
+    "query": "heritage stay, close to the river if possible",
+    "args": {
+      "city": "Guwahati"
+    },
+    "expect_archetype": "quiet_heritage"
+  },
+  {
+    "id": "R20",
+    "query": "cheap bed, need some peace and quiet",
+    "args": {
+      "city": "Kaziranga"
+    },
+    "expect_archetype": "backpacker"
+  },
+  {
+    "id": "R21",
+    "query": "jungle resort, but with good wifi for work",
+    "args": {
+      "city": "Kaziranga"
+    },
+    "expect_archetype": "wildlife_lodge"
+  },
+  {
+    "id": "R22",
+    "query": "kids need space, we don't care if it's far",
+    "args": {
+      "city": "Tezpur"
+    },
+    "expect_archetype": "family"
+  },
+  {
+    "id": "R23",
+    "query": "riverside, but we are on a budget",
+    "args": {
+      "city": "Guwahati"
+    },
+    "expect_archetype": "riverside"
+  },
+  {
+    "id": "R24",
+    "query": "old house, need to be able to work",
+    "args": {
+      "city": "Majuli"
+    },
+    "expect_archetype": "quiet_heritage"
+  },
+  {
+    "id": "R25",
+    "query": "business trip, need a lively place in the evening",
+    "args": {
+      "city": "Sivasagar"
+    },
+    "expect_archetype": "central_business"
+  }
+]

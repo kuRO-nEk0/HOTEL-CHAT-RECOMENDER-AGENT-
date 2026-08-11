@@ -1,0 +1,2283 @@
+[
+  {
+    "id": "P001",
+    "name": "Puratan Retreat",
+    "archetype": "quiet_heritage",
+    "type": "homestay",
+    "city": "Guwahati",
+    "state": "Assam",
+    "locality": "Zoo Road",
+    "star_rating": 3,
+    "price_per_night_inr": 3250,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "breakfast_included",
+      "garden",
+      "parking",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted"
+    ],
+    "signals": {
+      "avg_rating": 4.6,
+      "review_count": 44,
+      "quietness": 4.3,
+      "distance_center_km": 1.6
+    },
+    "blurb": "Homestay in Zoo Road, Guwahati. Suits guests who want calm over convenience. Old teak interiors and a shaded courtyard. Good for older travellers, couples, anyone who sleeps lightly."
+  },
+  {
+    "id": "P002",
+    "name": "Central Resort",
+    "archetype": "central_business",
+    "type": "hotel",
+    "city": "Guwahati",
+    "state": "Assam",
+    "locality": "Dispur",
+    "star_rating": 3,
+    "price_per_night_inr": 2700,
+    "max_occupancy": 4,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "elevator",
+      "front_desk_24h",
+      "parking",
+      "restaurant",
+      "wifi",
+      "workspace"
+    ],
+    "policies": [
+      "local_id_accepted"
+    ],
+    "signals": {
+      "avg_rating": 4.2,
+      "review_count": 301,
+      "quietness": 3.3,
+      "distance_center_km": 11.4
+    },
+    "blurb": "Hotel in Dispur, Guwahati. Efficient rather than charming. Walking distance to offices, banks and the main market. Good for business travellers and short work trips."
+  },
+  {
+    "id": "P003",
+    "name": "Nest Stay",
+    "archetype": "backpacker",
+    "type": "lodge",
+    "city": "Guwahati",
+    "state": "Assam",
+    "locality": "Dispur",
+    "star_rating": 2,
+    "price_per_night_inr": 1450,
+    "max_occupancy": 3,
+    "is_available": true,
+    "amenities": [
+      "front_desk_24h",
+      "kitchenette",
+      "laundry",
+      "wifi",
+      "workspace"
+    ],
+    "policies": [
+      "veg_only_kitchen"
+    ],
+    "signals": {
+      "avg_rating": 4.4,
+      "review_count": 579,
+      "quietness": 2.2,
+      "distance_center_km": 0.5
+    },
+    "blurb": "Hostel in Dispur, Guwahati. Common area where people actually talk to each other. Basic, clean, cheap. Good for solo travellers on a tight budget. Pure vegetarian kitchen."
+  },
+  {
+    "id": "P004",
+    "name": "Heritage House",
+    "archetype": "quiet_heritage",
+    "type": "guesthouse",
+    "city": "Guwahati",
+    "state": "Assam",
+    "locality": "Chandmari",
+    "star_rating": 3,
+    "price_per_night_inr": 3300,
+    "max_occupancy": 4,
+    "is_available": true,
+    "amenities": [
+      "breakfast_included",
+      "garden",
+      "parking",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted"
+    ],
+    "signals": {
+      "avg_rating": 4.5,
+      "review_count": 330,
+      "quietness": 4.8,
+      "distance_center_km": 8.2
+    },
+    "blurb": "Homestay in Chandmari, Guwahati. Unhurried, low-rise, well away from traffic. Suits guests who want calm over convenience. Good for older travellers, couples, anyone who sleeps lightly."
+  },
+  {
+    "id": "P005",
+    "name": "Bunk House",
+    "archetype": "backpacker",
+    "type": "lodge",
+    "city": "Guwahati",
+    "state": "Assam",
+    "locality": "Beltola",
+    "star_rating": 2,
+    "price_per_night_inr": 1200,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "front_desk_24h",
+      "kitchenette",
+      "wifi"
+    ],
+    "policies": [
+      "pets_allowed",
+      "unmarried_couples_allowed"
+    ],
+    "signals": {
+      "avg_rating": 3.5,
+      "review_count": 133,
+      "quietness": 2.5,
+      "distance_center_km": 5.4
+    },
+    "blurb": "Hostel in Beltola, Guwahati. Basic, clean, cheap. Dorms and a few private rooms. Good for solo travellers on a tight budget. Pets are welcome."
+  },
+  {
+    "id": "P006",
+    "name": "Bunk Resort",
+    "archetype": "backpacker",
+    "type": "hostel",
+    "city": "Guwahati",
+    "state": "Assam",
+    "locality": "Paltan Bazar",
+    "star_rating": 4,
+    "price_per_night_inr": 8950,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "front_desk_24h",
+      "kitchenette",
+      "laundry",
+      "wifi",
+      "workspace"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "pets_allowed",
+      "unmarried_couples_allowed"
+    ],
+    "signals": {
+      "avg_rating": 3.8,
+      "review_count": 30,
+      "quietness": 2.1,
+      "distance_center_km": 1.0
+    },
+    "blurb": "Hostel in Paltan Bazar, Guwahati. Basic, clean, cheap. Dorms and a few private rooms. Good for solo travellers on a tight budget. Pets are welcome."
+  },
+  {
+    "id": "P007",
+    "name": "Executive Retreat",
+    "archetype": "central_business",
+    "type": "hotel",
+    "city": "Guwahati",
+    "state": "Assam",
+    "locality": "Dispur",
+    "star_rating": 3,
+    "price_per_night_inr": 3500,
+    "max_occupancy": 2,
+    "is_available": false,
+    "amenities": [
+      "air_conditioning",
+      "banquet_hall",
+      "bar",
+      "elevator",
+      "front_desk_24h",
+      "gym",
+      "laundry",
+      "parking",
+      "restaurant",
+      "wifi",
+      "workspace"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "pets_allowed",
+      "unmarried_couples_allowed",
+      "veg_only_kitchen"
+    ],
+    "signals": {
+      "avg_rating": 4.1,
+      "review_count": 480,
+      "quietness": 3.1,
+      "distance_center_km": 6.5
+    },
+    "blurb": "Hotel in Dispur, Guwahati. In the middle of the commercial district. Walking distance to offices, banks and the main market. Good for business travellers and short work trips. Pure vegetarian kitchen. Pets are welcome."
+  },
+  {
+    "id": "P008",
+    "name": "Family Inn Lodge",
+    "archetype": "family",
+    "type": "serviced_apartment",
+    "city": "Guwahati",
+    "state": "Assam",
+    "locality": "Dispur",
+    "star_rating": 3,
+    "price_per_night_inr": 3250,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "elevator",
+      "laundry",
+      "parking",
+      "power_backup",
+      "restaurant",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "unmarried_couples_allowed"
+    ],
+    "signals": {
+      "avg_rating": 4.4,
+      "review_count": 479,
+      "quietness": 4.1,
+      "distance_center_km": 9.0
+    },
+    "blurb": "Hotel in Dispur, Guwahati. Large rooms with space for an extra bed. Kitchen can do plain, non-spicy meals. Good for families with children or elderly parents."
+  },
+  {
+    "id": "P009",
+    "name": "Base House",
+    "archetype": "backpacker",
+    "type": "lodge",
+    "city": "Guwahati",
+    "state": "Assam",
+    "locality": "Paltan Bazar",
+    "star_rating": 2,
+    "price_per_night_inr": 1150,
+    "max_occupancy": 3,
+    "is_available": true,
+    "amenities": [
+      "front_desk_24h",
+      "kitchenette",
+      "laundry",
+      "wifi"
+    ],
+    "policies": [
+      "unmarried_couples_allowed",
+      "veg_only_kitchen"
+    ],
+    "signals": {
+      "avg_rating": 3.9,
+      "review_count": 217,
+      "quietness": 2.9,
+      "distance_center_km": 1.6
+    },
+    "blurb": "Hostel in Paltan Bazar, Guwahati. Dorms and a few private rooms. Basic, clean, cheap. Good for solo travellers on a tight budget. Pure vegetarian kitchen."
+  },
+  {
+    "id": "P010",
+    "name": "Baruah Bhawan House",
+    "archetype": "quiet_heritage",
+    "type": "homestay",
+    "city": "Guwahati",
+    "state": "Assam",
+    "locality": "Zoo Road",
+    "star_rating": 3,
+    "price_per_night_inr": 2000,
+    "max_occupancy": 4,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "breakfast_included",
+      "garden",
+      "parking",
+      "wifi"
+    ],
+    "policies": [
+      "pets_allowed",
+      "wheelchair_accessible"
+    ],
+    "signals": {
+      "avg_rating": 4.3,
+      "review_count": 223,
+      "quietness": 4.4,
+      "distance_center_km": 6.7
+    },
+    "blurb": "Homestay in Zoo Road, Guwahati. Old teak interiors and a shaded courtyard. Unhurried, low-rise, well away from traffic. Good for older travellers, couples, anyone who sleeps lightly. Pets are welcome."
+  },
+  {
+    "id": "P011",
+    "name": "Waterfront House",
+    "archetype": "riverside",
+    "type": "resort",
+    "city": "Guwahati",
+    "state": "Assam",
+    "locality": "Beltola",
+    "star_rating": 4,
+    "price_per_night_inr": 8750,
+    "max_occupancy": 3,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "bar",
+      "garden",
+      "parking",
+      "restaurant",
+      "room_service",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "pets_allowed",
+      "unmarried_couples_allowed"
+    ],
+    "signals": {
+      "avg_rating": 4.3,
+      "review_count": 181,
+      "quietness": 4.1,
+      "distance_center_km": 7.1
+    },
+    "blurb": "Hotel in Beltola, Guwahati. River-facing rooms and an evening terrace. Sunset views are the main reason people book. Good for anniversaries, slow weekends, guests who want a view. Pets are welcome."
+  },
+  {
+    "id": "P012",
+    "name": "Green Park House",
+    "archetype": "family",
+    "type": "hotel",
+    "city": "Guwahati",
+    "state": "Assam",
+    "locality": "Dispur",
+    "star_rating": 3,
+    "price_per_night_inr": 3700,
+    "max_occupancy": 4,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "elevator",
+      "kitchenette",
+      "laundry",
+      "parking",
+      "power_backup",
+      "restaurant",
+      "room_service",
+      "wifi"
+    ],
+    "policies": [],
+    "signals": {
+      "avg_rating": 4.0,
+      "review_count": 193,
+      "quietness": 3.8,
+      "distance_center_km": 6.9
+    },
+    "blurb": "Hotel in Dispur, Guwahati. Large rooms with space for an extra bed. Step-free access from the car park. Good for families with children or elderly parents."
+  },
+  {
+    "id": "P013",
+    "name": "Crown Retreat",
+    "archetype": "central_business",
+    "type": "hotel",
+    "city": "Guwahati",
+    "state": "Assam",
+    "locality": "Beltola",
+    "star_rating": 4,
+    "price_per_night_inr": 8250,
+    "max_occupancy": 4,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "banquet_hall",
+      "elevator",
+      "front_desk_24h",
+      "gym",
+      "laundry",
+      "parking",
+      "restaurant",
+      "wifi",
+      "workspace"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "pets_allowed",
+      "unmarried_couples_allowed"
+    ],
+    "signals": {
+      "avg_rating": 4.3,
+      "review_count": 429,
+      "quietness": 3.3,
+      "distance_center_km": 7.8
+    },
+    "blurb": "Hotel in Beltola, Guwahati. Walking distance to offices, banks and the main market. Efficient rather than charming. Good for business travellers and short work trips. Pets are welcome."
+  },
+  {
+    "id": "P014",
+    "name": "Waterfront Retreat",
+    "archetype": "riverside",
+    "type": "hotel",
+    "city": "Guwahati",
+    "state": "Assam",
+    "locality": "Beltola",
+    "star_rating": 4,
+    "price_per_night_inr": 10350,
+    "max_occupancy": 3,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "airport_shuttle",
+      "bar",
+      "garden",
+      "gym",
+      "parking",
+      "pool",
+      "restaurant",
+      "room_service",
+      "spa",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "unmarried_couples_allowed",
+      "veg_only_kitchen"
+    ],
+    "signals": {
+      "avg_rating": 4.9,
+      "review_count": 373,
+      "quietness": 4.6,
+      "distance_center_km": 5.7
+    },
+    "blurb": "Hotel in Beltola, Guwahati. Overlooking the brahmaputra. Sunset views are the main reason people book. Good for anniversaries, slow weekends, guests who want a view. Pure vegetarian kitchen."
+  },
+  {
+    "id": "P015",
+    "name": "Grand Retreat",
+    "archetype": "central_business",
+    "type": "hotel",
+    "city": "Guwahati",
+    "state": "Assam",
+    "locality": "Paltan Bazar",
+    "star_rating": 3,
+    "price_per_night_inr": 4100,
+    "max_occupancy": 4,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "banquet_hall",
+      "elevator",
+      "front_desk_24h",
+      "parking",
+      "restaurant",
+      "wifi",
+      "workspace"
+    ],
+    "policies": [
+      "local_id_accepted"
+    ],
+    "signals": {
+      "avg_rating": 4.0,
+      "review_count": 493,
+      "quietness": 2.4,
+      "distance_center_km": 12.3
+    },
+    "blurb": "Hotel in Paltan Bazar, Guwahati. Walking distance to offices, banks and the main market. Efficient rather than charming. Good for business travellers and short work trips."
+  },
+  {
+    "id": "P016",
+    "name": "Riverview Lodge",
+    "archetype": "riverside",
+    "type": "hotel",
+    "city": "Guwahati",
+    "state": "Assam",
+    "locality": "Dispur",
+    "star_rating": 4,
+    "price_per_night_inr": 6000,
+    "max_occupancy": 2,
+    "is_available": false,
+    "amenities": [
+      "air_conditioning",
+      "bar",
+      "garden",
+      "parking",
+      "restaurant",
+      "room_service",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "pets_allowed",
+      "unmarried_couples_allowed"
+    ],
+    "signals": {
+      "avg_rating": 4.3,
+      "review_count": 411,
+      "quietness": 4.5,
+      "distance_center_km": 2.0
+    },
+    "blurb": "Hotel in Dispur, Guwahati. Spacious grounds, slower pace. River-facing rooms and an evening terrace. Good for anniversaries, slow weekends, guests who want a view. Pets are welcome."
+  },
+  {
+    "id": "P017",
+    "name": "Family Inn Hotel",
+    "archetype": "family",
+    "type": "serviced_apartment",
+    "city": "Guwahati",
+    "state": "Assam",
+    "locality": "Dispur",
+    "star_rating": 3,
+    "price_per_night_inr": 2150,
+    "max_occupancy": 3,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "elevator",
+      "kitchenette",
+      "laundry",
+      "parking",
+      "pool",
+      "power_backup",
+      "restaurant",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "unmarried_couples_allowed"
+    ],
+    "signals": {
+      "avg_rating": 4.3,
+      "review_count": 457,
+      "quietness": 3.6,
+      "distance_center_km": 6.0
+    },
+    "blurb": "Hotel in Dispur, Guwahati. Step-free access from the car park. Large rooms with space for an extra bed. Good for families with children or elderly parents."
+  },
+  {
+    "id": "P018",
+    "name": "Sunshine Resort",
+    "archetype": "family",
+    "type": "hotel",
+    "city": "Guwahati",
+    "state": "Assam",
+    "locality": "Paltan Bazar",
+    "star_rating": 3,
+    "price_per_night_inr": 3150,
+    "max_occupancy": 3,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "elevator",
+      "laundry",
+      "parking",
+      "power_backup",
+      "restaurant",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "pets_allowed",
+      "wheelchair_accessible"
+    ],
+    "signals": {
+      "avg_rating": 4.4,
+      "review_count": 426,
+      "quietness": 3.6,
+      "distance_center_km": 12.8
+    },
+    "blurb": "Hotel in Paltan Bazar, Guwahati. Step-free access from the car park. Kitchen can do plain, non-spicy meals. Good for families with children or elderly parents. Pets are welcome."
+  },
+  {
+    "id": "P019",
+    "name": "Heritage Inn",
+    "archetype": "quiet_heritage",
+    "type": "guesthouse",
+    "city": "Guwahati",
+    "state": "Assam",
+    "locality": "Dispur",
+    "star_rating": 2,
+    "price_per_night_inr": 900,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "breakfast_included",
+      "garden",
+      "parking",
+      "wifi"
+    ],
+    "policies": [
+      "veg_only_kitchen",
+      "wheelchair_accessible"
+    ],
+    "signals": {
+      "avg_rating": 4.7,
+      "review_count": 14,
+      "quietness": 4.4,
+      "distance_center_km": 12.7
+    },
+    "blurb": "Homestay in Dispur, Guwahati. Unhurried, low-rise, well away from traffic. Suits guests who want calm over convenience. Good for older travellers, couples, anyone who sleeps lightly. Pure vegetarian kitchen."
+  },
+  {
+    "id": "P020",
+    "name": "Riverview Resort",
+    "archetype": "riverside",
+    "type": "resort",
+    "city": "Guwahati",
+    "state": "Assam",
+    "locality": "Zoo Road",
+    "star_rating": 3,
+    "price_per_night_inr": 2850,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "airport_shuttle",
+      "bar",
+      "garden",
+      "gym",
+      "parking",
+      "pool",
+      "restaurant",
+      "room_service",
+      "spa",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted"
+    ],
+    "signals": {
+      "avg_rating": 4.2,
+      "review_count": 32,
+      "quietness": 4.1,
+      "distance_center_km": 10.8
+    },
+    "blurb": "Hotel in Zoo Road, Guwahati. Sunset views are the main reason people book. Spacious grounds, slower pace. Good for anniversaries, slow weekends, guests who want a view."
+  },
+  {
+    "id": "P021",
+    "name": "Canopy Retreat",
+    "archetype": "wildlife_lodge",
+    "type": "lodge",
+    "city": "Kaziranga",
+    "state": "Assam",
+    "locality": "Kohora",
+    "star_rating": 4,
+    "price_per_night_inr": 6250,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "airport_shuttle",
+      "garden",
+      "parking",
+      "pool",
+      "power_backup",
+      "restaurant",
+      "spa",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "unmarried_couples_allowed"
+    ],
+    "signals": {
+      "avg_rating": 4.7,
+      "review_count": 608,
+      "quietness": 4.6,
+      "distance_center_km": 13.7
+    },
+    "blurb": "Resort in Kohora, Kaziranga. No traffic, only birds. At the edge of the forest, cottages spread through the trees. Good for safari trips and anyone who wants to be off the grid."
+  },
+  {
+    "id": "P022",
+    "name": "Sunshine Lodge",
+    "archetype": "family",
+    "type": "hotel",
+    "city": "Kaziranga",
+    "state": "Assam",
+    "locality": "Kohora",
+    "star_rating": 2,
+    "price_per_night_inr": 1400,
+    "max_occupancy": 3,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "elevator",
+      "laundry",
+      "parking",
+      "power_backup",
+      "restaurant",
+      "room_service",
+      "wifi"
+    ],
+    "policies": [
+      "unmarried_couples_allowed",
+      "wheelchair_accessible"
+    ],
+    "signals": {
+      "avg_rating": 4.6,
+      "review_count": 412,
+      "quietness": 3.7,
+      "distance_center_km": 0.8
+    },
+    "blurb": "Hotel in Kohora, Kaziranga. Large rooms with space for an extra bed. Ground-floor rooms available on request. Good for families with children or elderly parents."
+  },
+  {
+    "id": "P023",
+    "name": "Jungle Retreat",
+    "archetype": "wildlife_lodge",
+    "type": "lodge",
+    "city": "Kaziranga",
+    "state": "Assam",
+    "locality": "Agoratoli",
+    "star_rating": 4,
+    "price_per_night_inr": 10400,
+    "max_occupancy": 3,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "garden",
+      "parking",
+      "power_backup",
+      "restaurant",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "unmarried_couples_allowed"
+    ],
+    "signals": {
+      "avg_rating": 4.6,
+      "review_count": 394,
+      "quietness": 4.5,
+      "distance_center_km": 0.7
+    },
+    "blurb": "Resort in Agoratoli, Kaziranga. Safari pickups arrange from reception before dawn. At the edge of the forest, cottages spread through the trees. Good for safari trips and anyone who wants to be off the grid."
+  },
+  {
+    "id": "P024",
+    "name": "Green Park Resort",
+    "archetype": "family",
+    "type": "serviced_apartment",
+    "city": "Kaziranga",
+    "state": "Assam",
+    "locality": "Agoratoli",
+    "star_rating": 3,
+    "price_per_night_inr": 3350,
+    "max_occupancy": 3,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "elevator",
+      "laundry",
+      "parking",
+      "power_backup",
+      "restaurant",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "wheelchair_accessible"
+    ],
+    "signals": {
+      "avg_rating": 4.3,
+      "review_count": 84,
+      "quietness": 3.2,
+      "distance_center_km": 3.6
+    },
+    "blurb": "Hotel in Agoratoli, Kaziranga. Ground-floor rooms available on request. Large rooms with space for an extra bed. Good for families with children or elderly parents."
+  },
+  {
+    "id": "P025",
+    "name": "Wanderer House",
+    "archetype": "backpacker",
+    "type": "hostel",
+    "city": "Kaziranga",
+    "state": "Assam",
+    "locality": "Kohora",
+    "star_rating": 4,
+    "price_per_night_inr": 9000,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "front_desk_24h",
+      "wifi",
+      "workspace"
+    ],
+    "policies": [],
+    "signals": {
+      "avg_rating": 4.0,
+      "review_count": 600,
+      "quietness": 3.0,
+      "distance_center_km": 10.2
+    },
+    "blurb": "Hostel in Kohora, Kaziranga. Common area where people actually talk to each other. Dorms and a few private rooms. Good for solo travellers on a tight budget."
+  },
+  {
+    "id": "P026",
+    "name": "Wild Hotel",
+    "archetype": "wildlife_lodge",
+    "type": "lodge",
+    "city": "Kaziranga",
+    "state": "Assam",
+    "locality": "Kohora",
+    "star_rating": 4,
+    "price_per_night_inr": 7050,
+    "max_occupancy": 2,
+    "is_available": false,
+    "amenities": [
+      "air_conditioning",
+      "airport_shuttle",
+      "garden",
+      "parking",
+      "power_backup",
+      "restaurant",
+      "spa",
+      "wifi"
+    ],
+    "policies": [
+      "unmarried_couples_allowed"
+    ],
+    "signals": {
+      "avg_rating": 4.6,
+      "review_count": 507,
+      "quietness": 4.7,
+      "distance_center_km": 5.9
+    },
+    "blurb": "Resort in Kohora, Kaziranga. No traffic, only birds. Patchy mobile signal, which most guests count as a feature. Good for safari trips and anyone who wants to be off the grid."
+  },
+  {
+    "id": "P027",
+    "name": "Backpackers House",
+    "archetype": "backpacker",
+    "type": "hostel",
+    "city": "Kaziranga",
+    "state": "Assam",
+    "locality": "Bagori",
+    "star_rating": 2,
+    "price_per_night_inr": 700,
+    "max_occupancy": 3,
+    "is_available": true,
+    "amenities": [
+      "front_desk_24h",
+      "laundry",
+      "wifi",
+      "workspace"
+    ],
+    "policies": [
+      "local_id_accepted"
+    ],
+    "signals": {
+      "avg_rating": 4.2,
+      "review_count": 356,
+      "quietness": 2.8,
+      "distance_center_km": 8.1
+    },
+    "blurb": "Hostel in Bagori, Kaziranga. Common area where people actually talk to each other. Dorms and a few private rooms. Good for solo travellers on a tight budget."
+  },
+  {
+    "id": "P028",
+    "name": "Bunk Retreat",
+    "archetype": "backpacker",
+    "type": "lodge",
+    "city": "Kaziranga",
+    "state": "Assam",
+    "locality": "Bagori",
+    "star_rating": 2,
+    "price_per_night_inr": 1550,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "front_desk_24h",
+      "wifi"
+    ],
+    "policies": [
+      "veg_only_kitchen"
+    ],
+    "signals": {
+      "avg_rating": 4.4,
+      "review_count": 188,
+      "quietness": 2.7,
+      "distance_center_km": 3.5
+    },
+    "blurb": "Hostel in Bagori, Kaziranga. Basic, clean, cheap. Gets lively in the evenings. Good for solo travellers on a tight budget. Pure vegetarian kitchen."
+  },
+  {
+    "id": "P029",
+    "name": "Canopy Hotel",
+    "archetype": "wildlife_lodge",
+    "type": "lodge",
+    "city": "Kaziranga",
+    "state": "Assam",
+    "locality": "Kohora",
+    "star_rating": 4,
+    "price_per_night_inr": 8900,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "garden",
+      "parking",
+      "pool",
+      "power_backup",
+      "restaurant",
+      "spa",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "pets_allowed",
+      "unmarried_couples_allowed"
+    ],
+    "signals": {
+      "avg_rating": 4.2,
+      "review_count": 49,
+      "quietness": 4.6,
+      "distance_center_km": 5.5
+    },
+    "blurb": "Resort in Kohora, Kaziranga. Safari pickups arrange from reception before dawn. Patchy mobile signal, which most guests count as a feature. Good for safari trips and anyone who wants to be off the grid. Pets are welcome."
+  },
+  {
+    "id": "P030",
+    "name": "Family Inn Inn",
+    "archetype": "family",
+    "type": "hotel",
+    "city": "Kaziranga",
+    "state": "Assam",
+    "locality": "Agoratoli",
+    "star_rating": 3,
+    "price_per_night_inr": 2100,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "elevator",
+      "kitchenette",
+      "laundry",
+      "parking",
+      "power_backup",
+      "restaurant",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "pets_allowed"
+    ],
+    "signals": {
+      "avg_rating": 4.2,
+      "review_count": 121,
+      "quietness": 3.4,
+      "distance_center_km": 5.2
+    },
+    "blurb": "Hotel in Agoratoli, Kaziranga. Step-free access from the car park. Ground-floor rooms available on request. Good for families with children or elderly parents. Pets are welcome."
+  },
+  {
+    "id": "P031",
+    "name": "Old House Inn",
+    "archetype": "quiet_heritage",
+    "type": "guesthouse",
+    "city": "Jorhat",
+    "state": "Assam",
+    "locality": "Tarajan",
+    "star_rating": 3,
+    "price_per_night_inr": 3000,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "breakfast_included",
+      "garden",
+      "parking",
+      "restaurant",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "unmarried_couples_allowed",
+      "wheelchair_accessible"
+    ],
+    "signals": {
+      "avg_rating": 4.4,
+      "review_count": 87,
+      "quietness": 4.5,
+      "distance_center_km": 0.6
+    },
+    "blurb": "Homestay in Tarajan, Jorhat. Unhurried, low-rise, well away from traffic. Restored family home on a quiet lane. Good for older travellers, couples, anyone who sleeps lightly."
+  },
+  {
+    "id": "P032",
+    "name": "Green Park Stay",
+    "archetype": "family",
+    "type": "serviced_apartment",
+    "city": "Jorhat",
+    "state": "Assam",
+    "locality": "Tarajan",
+    "star_rating": 3,
+    "price_per_night_inr": 2150,
+    "max_occupancy": 3,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "elevator",
+      "laundry",
+      "parking",
+      "pool",
+      "power_backup",
+      "restaurant",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "unmarried_couples_allowed",
+      "wheelchair_accessible"
+    ],
+    "signals": {
+      "avg_rating": 4.0,
+      "review_count": 329,
+      "quietness": 3.6,
+      "distance_center_km": 10.8
+    },
+    "blurb": "Hotel in Tarajan, Jorhat. Large rooms with space for an extra bed. Kitchen can do plain, non-spicy meals. Good for families with children or elderly parents."
+  },
+  {
+    "id": "P033",
+    "name": "Grand Retreat",
+    "archetype": "central_business",
+    "type": "hotel",
+    "city": "Jorhat",
+    "state": "Assam",
+    "locality": "AT Road",
+    "star_rating": 3,
+    "price_per_night_inr": 2050,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "banquet_hall",
+      "bar",
+      "elevator",
+      "front_desk_24h",
+      "gym",
+      "laundry",
+      "parking",
+      "restaurant",
+      "wifi",
+      "workspace"
+    ],
+    "policies": [
+      "local_id_accepted"
+    ],
+    "signals": {
+      "avg_rating": 4.1,
+      "review_count": 334,
+      "quietness": 2.8,
+      "distance_center_km": 13.9
+    },
+    "blurb": "Hotel in AT Road, Jorhat. Efficient rather than charming. Street noise is noticeable on lower floors. Good for business travellers and short work trips."
+  },
+  {
+    "id": "P034",
+    "name": "Thaan House",
+    "archetype": "quiet_heritage",
+    "type": "guesthouse",
+    "city": "Jorhat",
+    "state": "Assam",
+    "locality": "AT Road",
+    "star_rating": 3,
+    "price_per_night_inr": 2850,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "breakfast_included",
+      "garden",
+      "parking",
+      "restaurant",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "unmarried_couples_allowed"
+    ],
+    "signals": {
+      "avg_rating": 4.5,
+      "review_count": 627,
+      "quietness": 4.6,
+      "distance_center_km": 8.0
+    },
+    "blurb": "Homestay in AT Road, Jorhat. Unhurried, low-rise, well away from traffic. Old teak interiors and a shaded courtyard. Good for older travellers, couples, anyone who sleeps lightly."
+  },
+  {
+    "id": "P035",
+    "name": "Green Park Inn",
+    "archetype": "family",
+    "type": "serviced_apartment",
+    "city": "Jorhat",
+    "state": "Assam",
+    "locality": "Tarajan",
+    "star_rating": 3,
+    "price_per_night_inr": 3000,
+    "max_occupancy": 3,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "elevator",
+      "laundry",
+      "parking",
+      "power_backup",
+      "restaurant",
+      "room_service",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "unmarried_couples_allowed"
+    ],
+    "signals": {
+      "avg_rating": 4.4,
+      "review_count": 445,
+      "quietness": 3.3,
+      "distance_center_km": 8.7
+    },
+    "blurb": "Hotel in Tarajan, Jorhat. Kitchen can do plain, non-spicy meals. Ground-floor rooms available on request. Good for families with children or elderly parents."
+  },
+  {
+    "id": "P036",
+    "name": "Green Park Stay",
+    "archetype": "family",
+    "type": "hotel",
+    "city": "Jorhat",
+    "state": "Assam",
+    "locality": "Tarajan",
+    "star_rating": 2,
+    "price_per_night_inr": 900,
+    "max_occupancy": 4,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "elevator",
+      "kitchenette",
+      "laundry",
+      "parking",
+      "pool",
+      "power_backup",
+      "restaurant",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted"
+    ],
+    "signals": {
+      "avg_rating": 4.5,
+      "review_count": 92,
+      "quietness": 3.8,
+      "distance_center_km": 10.4
+    },
+    "blurb": "Hotel in Tarajan, Jorhat. Step-free access from the car park. Ground-floor rooms available on request. Good for families with children or elderly parents."
+  },
+  {
+    "id": "P037",
+    "name": "Old House Hotel",
+    "archetype": "quiet_heritage",
+    "type": "homestay",
+    "city": "Jorhat",
+    "state": "Assam",
+    "locality": "Gar Ali",
+    "star_rating": 3,
+    "price_per_night_inr": 2450,
+    "max_occupancy": 3,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "breakfast_included",
+      "garden",
+      "parking",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "pets_allowed",
+      "unmarried_couples_allowed"
+    ],
+    "signals": {
+      "avg_rating": 4.2,
+      "review_count": 512,
+      "quietness": 4.6,
+      "distance_center_km": 10.5
+    },
+    "blurb": "Homestay in Gar Ali, Jorhat. Suits guests who want calm over convenience. Unhurried, low-rise, well away from traffic. Good for older travellers, couples, anyone who sleeps lightly. Pets are welcome."
+  },
+  {
+    "id": "P038",
+    "name": "Crown Resort",
+    "archetype": "central_business",
+    "type": "hotel",
+    "city": "Jorhat",
+    "state": "Assam",
+    "locality": "Tarajan",
+    "star_rating": 3,
+    "price_per_night_inr": 3650,
+    "max_occupancy": 3,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "banquet_hall",
+      "elevator",
+      "front_desk_24h",
+      "parking",
+      "restaurant",
+      "wifi",
+      "workspace"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "unmarried_couples_allowed"
+    ],
+    "signals": {
+      "avg_rating": 4.2,
+      "review_count": 229,
+      "quietness": 3.4,
+      "distance_center_km": 13.4
+    },
+    "blurb": "Hotel in Tarajan, Jorhat. In the middle of the commercial district. Walking distance to offices, banks and the main market. Good for business travellers and short work trips."
+  },
+  {
+    "id": "P039",
+    "name": "Plaza Resort",
+    "archetype": "central_business",
+    "type": "hotel",
+    "city": "Jorhat",
+    "state": "Assam",
+    "locality": "AT Road",
+    "star_rating": 3,
+    "price_per_night_inr": 2550,
+    "max_occupancy": 3,
+    "is_available": false,
+    "amenities": [
+      "air_conditioning",
+      "bar",
+      "elevator",
+      "front_desk_24h",
+      "parking",
+      "restaurant",
+      "wifi",
+      "workspace"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "pets_allowed",
+      "unmarried_couples_allowed"
+    ],
+    "signals": {
+      "avg_rating": 4.0,
+      "review_count": 96,
+      "quietness": 2.8,
+      "distance_center_km": 1.7
+    },
+    "blurb": "Hotel in AT Road, Jorhat. Walking distance to offices, banks and the main market. Efficient rather than charming. Good for business travellers and short work trips. Pets are welcome."
+  },
+  {
+    "id": "P040",
+    "name": "Comfort Retreat",
+    "archetype": "family",
+    "type": "hotel",
+    "city": "Jorhat",
+    "state": "Assam",
+    "locality": "Tarajan",
+    "star_rating": 3,
+    "price_per_night_inr": 3650,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "elevator",
+      "kitchenette",
+      "laundry",
+      "parking",
+      "power_backup",
+      "restaurant",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted"
+    ],
+    "signals": {
+      "avg_rating": 4.1,
+      "review_count": 506,
+      "quietness": 3.4,
+      "distance_center_km": 0.5
+    },
+    "blurb": "Hotel in Tarajan, Jorhat. Ground-floor rooms available on request. Step-free access from the car park. Good for families with children or elderly parents."
+  },
+  {
+    "id": "P041",
+    "name": "Bunk Lodge",
+    "archetype": "backpacker",
+    "type": "lodge",
+    "city": "Majuli",
+    "state": "Assam",
+    "locality": "Kamalabari",
+    "star_rating": 2,
+    "price_per_night_inr": 1450,
+    "max_occupancy": 4,
+    "is_available": true,
+    "amenities": [
+      "front_desk_24h",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted"
+    ],
+    "signals": {
+      "avg_rating": 4.0,
+      "review_count": 479,
+      "quietness": 2.3,
+      "distance_center_km": 8.7
+    },
+    "blurb": "Hostel in Kamalabari, Majuli. Dorms and a few private rooms. Common area where people actually talk to each other. Good for solo travellers on a tight budget."
+  },
+  {
+    "id": "P042",
+    "name": "Base Lodge",
+    "archetype": "backpacker",
+    "type": "lodge",
+    "city": "Majuli",
+    "state": "Assam",
+    "locality": "Garamur",
+    "star_rating": 2,
+    "price_per_night_inr": 1000,
+    "max_occupancy": 4,
+    "is_available": true,
+    "amenities": [
+      "front_desk_24h",
+      "wifi"
+    ],
+    "policies": [
+      "unmarried_couples_allowed",
+      "veg_only_kitchen"
+    ],
+    "signals": {
+      "avg_rating": 4.3,
+      "review_count": 266,
+      "quietness": 2.5,
+      "distance_center_km": 12.8
+    },
+    "blurb": "Hostel in Garamur, Majuli. Dorms and a few private rooms. Common area where people actually talk to each other. Good for solo travellers on a tight budget. Pure vegetarian kitchen."
+  },
+  {
+    "id": "P043",
+    "name": "Baruah Bhawan Resort",
+    "archetype": "quiet_heritage",
+    "type": "homestay",
+    "city": "Majuli",
+    "state": "Assam",
+    "locality": "Kamalabari",
+    "star_rating": 4,
+    "price_per_night_inr": 8850,
+    "max_occupancy": 3,
+    "is_available": true,
+    "amenities": [
+      "breakfast_included",
+      "garden",
+      "parking",
+      "restaurant",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "unmarried_couples_allowed",
+      "wheelchair_accessible"
+    ],
+    "signals": {
+      "avg_rating": 4.6,
+      "review_count": 256,
+      "quietness": 4.3,
+      "distance_center_km": 5.1
+    },
+    "blurb": "Homestay in Kamalabari, Majuli. Restored family home on a quiet lane. Old teak interiors and a shaded courtyard. Good for older travellers, couples, anyone who sleeps lightly."
+  },
+  {
+    "id": "P044",
+    "name": "Bunk Lodge",
+    "archetype": "backpacker",
+    "type": "lodge",
+    "city": "Majuli",
+    "state": "Assam",
+    "locality": "Kamalabari",
+    "star_rating": 2,
+    "price_per_night_inr": 1450,
+    "max_occupancy": 3,
+    "is_available": true,
+    "amenities": [
+      "front_desk_24h",
+      "kitchenette",
+      "wifi",
+      "workspace"
+    ],
+    "policies": [
+      "unmarried_couples_allowed",
+      "veg_only_kitchen"
+    ],
+    "signals": {
+      "avg_rating": 4.3,
+      "review_count": 214,
+      "quietness": 2.6,
+      "distance_center_km": 10.7
+    },
+    "blurb": "Hostel in Kamalabari, Majuli. Common area where people actually talk to each other. Gets lively in the evenings. Good for solo travellers on a tight budget. Pure vegetarian kitchen."
+  },
+  {
+    "id": "P045",
+    "name": "Heritage Retreat",
+    "archetype": "quiet_heritage",
+    "type": "homestay",
+    "city": "Majuli",
+    "state": "Assam",
+    "locality": "Garamur",
+    "star_rating": 3,
+    "price_per_night_inr": 2550,
+    "max_occupancy": 4,
+    "is_available": true,
+    "amenities": [
+      "breakfast_included",
+      "garden",
+      "parking",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "unmarried_couples_allowed"
+    ],
+    "signals": {
+      "avg_rating": 4.1,
+      "review_count": 117,
+      "quietness": 4.8,
+      "distance_center_km": 7.9
+    },
+    "blurb": "Homestay in Garamur, Majuli. Unhurried, low-rise, well away from traffic. Restored family home on a quiet lane. Good for older travellers, couples, anyone who sleeps lightly."
+  },
+  {
+    "id": "P046",
+    "name": "Puratan Hotel",
+    "archetype": "quiet_heritage",
+    "type": "homestay",
+    "city": "Majuli",
+    "state": "Assam",
+    "locality": "Garamur",
+    "star_rating": 3,
+    "price_per_night_inr": 2850,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "breakfast_included",
+      "garden",
+      "parking",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "unmarried_couples_allowed",
+      "veg_only_kitchen"
+    ],
+    "signals": {
+      "avg_rating": 4.3,
+      "review_count": 517,
+      "quietness": 4.6,
+      "distance_center_km": 9.0
+    },
+    "blurb": "Homestay in Garamur, Majuli. Restored family home on a quiet lane. Old teak interiors and a shaded courtyard. Good for older travellers, couples, anyone who sleeps lightly. Pure vegetarian kitchen."
+  },
+  {
+    "id": "P047",
+    "name": "Old House Stay",
+    "archetype": "quiet_heritage",
+    "type": "homestay",
+    "city": "Majuli",
+    "state": "Assam",
+    "locality": "Garamur",
+    "star_rating": 3,
+    "price_per_night_inr": 3550,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "breakfast_included",
+      "garden",
+      "parking",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted"
+    ],
+    "signals": {
+      "avg_rating": 4.4,
+      "review_count": 245,
+      "quietness": 4.5,
+      "distance_center_km": 10.8
+    },
+    "blurb": "Homestay in Garamur, Majuli. Suits guests who want calm over convenience. Old teak interiors and a shaded courtyard. Good for older travellers, couples, anyone who sleeps lightly."
+  },
+  {
+    "id": "P048",
+    "name": "Bunk House",
+    "archetype": "backpacker",
+    "type": "lodge",
+    "city": "Majuli",
+    "state": "Assam",
+    "locality": "Garamur",
+    "star_rating": 2,
+    "price_per_night_inr": 900,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "front_desk_24h",
+      "kitchenette",
+      "laundry",
+      "wifi",
+      "workspace"
+    ],
+    "policies": [
+      "unmarried_couples_allowed"
+    ],
+    "signals": {
+      "avg_rating": 3.7,
+      "review_count": 511,
+      "quietness": 2.7,
+      "distance_center_km": 7.1
+    },
+    "blurb": "Hostel in Garamur, Majuli. Gets lively in the evenings. Basic, clean, cheap. Good for solo travellers on a tight budget."
+  },
+  {
+    "id": "P049",
+    "name": "Kalita Villa Retreat",
+    "archetype": "quiet_heritage",
+    "type": "homestay",
+    "city": "Majuli",
+    "state": "Assam",
+    "locality": "Kamalabari",
+    "star_rating": 3,
+    "price_per_night_inr": 3900,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "breakfast_included",
+      "garden",
+      "parking",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "unmarried_couples_allowed",
+      "wheelchair_accessible"
+    ],
+    "signals": {
+      "avg_rating": 4.5,
+      "review_count": 272,
+      "quietness": 4.3,
+      "distance_center_km": 12.4
+    },
+    "blurb": "Homestay in Kamalabari, Majuli. Old teak interiors and a shaded courtyard. Restored family home on a quiet lane. Good for older travellers, couples, anyone who sleeps lightly."
+  },
+  {
+    "id": "P050",
+    "name": "Bunk House",
+    "archetype": "backpacker",
+    "type": "hostel",
+    "city": "Majuli",
+    "state": "Assam",
+    "locality": "Garamur",
+    "star_rating": 2,
+    "price_per_night_inr": 1450,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "front_desk_24h",
+      "laundry",
+      "wifi"
+    ],
+    "policies": [
+      "unmarried_couples_allowed"
+    ],
+    "signals": {
+      "avg_rating": 3.7,
+      "review_count": 337,
+      "quietness": 2.5,
+      "distance_center_km": 7.4
+    },
+    "blurb": "Hostel in Garamur, Majuli. Basic, clean, cheap. Dorms and a few private rooms. Good for solo travellers on a tight budget."
+  },
+  {
+    "id": "P051",
+    "name": "Family Inn Inn",
+    "archetype": "family",
+    "type": "hotel",
+    "city": "Tezpur",
+    "state": "Assam",
+    "locality": "Mission Chariali",
+    "star_rating": 3,
+    "price_per_night_inr": 2450,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "elevator",
+      "kitchenette",
+      "laundry",
+      "parking",
+      "power_backup",
+      "restaurant",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "unmarried_couples_allowed"
+    ],
+    "signals": {
+      "avg_rating": 4.4,
+      "review_count": 445,
+      "quietness": 3.3,
+      "distance_center_km": 7.1
+    },
+    "blurb": "Hotel in Mission Chariali, Tezpur. Ground-floor rooms available on request. Kitchen can do plain, non-spicy meals. Good for families with children or elderly parents."
+  },
+  {
+    "id": "P052",
+    "name": "Brahmaputra House",
+    "archetype": "riverside",
+    "type": "resort",
+    "city": "Tezpur",
+    "state": "Assam",
+    "locality": "Kolibari",
+    "star_rating": 4,
+    "price_per_night_inr": 10550,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "airport_shuttle",
+      "bar",
+      "garden",
+      "gym",
+      "parking",
+      "pool",
+      "restaurant",
+      "room_service",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "unmarried_couples_allowed"
+    ],
+    "signals": {
+      "avg_rating": 4.6,
+      "review_count": 491,
+      "quietness": 4.2,
+      "distance_center_km": 12.1
+    },
+    "blurb": "Hotel in Kolibari, Tezpur. Overlooking the brahmaputra. Spacious grounds, slower pace. Good for anniversaries, slow weekends, guests who want a view."
+  },
+  {
+    "id": "P053",
+    "name": "Plaza Inn",
+    "archetype": "central_business",
+    "type": "hotel",
+    "city": "Tezpur",
+    "state": "Assam",
+    "locality": "Kolibari",
+    "star_rating": 3,
+    "price_per_night_inr": 2550,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "elevator",
+      "front_desk_24h",
+      "parking",
+      "restaurant",
+      "wifi",
+      "workspace"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "unmarried_couples_allowed"
+    ],
+    "signals": {
+      "avg_rating": 4.1,
+      "review_count": 108,
+      "quietness": 3.3,
+      "distance_center_km": 10.4
+    },
+    "blurb": "Hotel in Kolibari, Tezpur. In the middle of the commercial district. Walking distance to offices, banks and the main market. Good for business travellers and short work trips."
+  },
+  {
+    "id": "P054",
+    "name": "Grand Stay",
+    "archetype": "central_business",
+    "type": "hotel",
+    "city": "Tezpur",
+    "state": "Assam",
+    "locality": "Kolibari",
+    "star_rating": 4,
+    "price_per_night_inr": 10150,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "banquet_hall",
+      "elevator",
+      "front_desk_24h",
+      "gym",
+      "laundry",
+      "parking",
+      "restaurant",
+      "wifi",
+      "workspace"
+    ],
+    "policies": [
+      "unmarried_couples_allowed"
+    ],
+    "signals": {
+      "avg_rating": 3.9,
+      "review_count": 607,
+      "quietness": 3.4,
+      "distance_center_km": 3.1
+    },
+    "blurb": "Hotel in Kolibari, Tezpur. In the middle of the commercial district. Walking distance to offices, banks and the main market. Good for business travellers and short work trips."
+  },
+  {
+    "id": "P055",
+    "name": "Family Inn Lodge",
+    "archetype": "family",
+    "type": "hotel",
+    "city": "Tezpur",
+    "state": "Assam",
+    "locality": "Mission Chariali",
+    "star_rating": 3,
+    "price_per_night_inr": 4000,
+    "max_occupancy": 4,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "elevator",
+      "kitchenette",
+      "laundry",
+      "parking",
+      "pool",
+      "power_backup",
+      "restaurant",
+      "room_service",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "pets_allowed"
+    ],
+    "signals": {
+      "avg_rating": 4.5,
+      "review_count": 192,
+      "quietness": 3.7,
+      "distance_center_km": 10.9
+    },
+    "blurb": "Hotel in Mission Chariali, Tezpur. Large rooms with space for an extra bed. Step-free access from the car park. Good for families with children or elderly parents. Pets are welcome."
+  },
+  {
+    "id": "P056",
+    "name": "Brahmaputra Hotel",
+    "archetype": "riverside",
+    "type": "resort",
+    "city": "Tezpur",
+    "state": "Assam",
+    "locality": "Kolibari",
+    "star_rating": 4,
+    "price_per_night_inr": 4750,
+    "max_occupancy": 2,
+    "is_available": false,
+    "amenities": [
+      "air_conditioning",
+      "bar",
+      "garden",
+      "parking",
+      "restaurant",
+      "room_service",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "pets_allowed",
+      "unmarried_couples_allowed"
+    ],
+    "signals": {
+      "avg_rating": 4.6,
+      "review_count": 501,
+      "quietness": 4.4,
+      "distance_center_km": 0.5
+    },
+    "blurb": "Hotel in Kolibari, Tezpur. River-facing rooms and an evening terrace. Spacious grounds, slower pace. Good for anniversaries, slow weekends, guests who want a view. Pets are welcome."
+  },
+  {
+    "id": "P057",
+    "name": "Crown Resort",
+    "archetype": "central_business",
+    "type": "hotel",
+    "city": "Tezpur",
+    "state": "Assam",
+    "locality": "Mission Chariali",
+    "star_rating": 3,
+    "price_per_night_inr": 2800,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "bar",
+      "elevator",
+      "front_desk_24h",
+      "gym",
+      "parking",
+      "restaurant",
+      "wifi",
+      "workspace"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "unmarried_couples_allowed",
+      "veg_only_kitchen"
+    ],
+    "signals": {
+      "avg_rating": 4.0,
+      "review_count": 373,
+      "quietness": 2.7,
+      "distance_center_km": 13.3
+    },
+    "blurb": "Hotel in Mission Chariali, Tezpur. In the middle of the commercial district. Walking distance to offices, banks and the main market. Good for business travellers and short work trips. Pure vegetarian kitchen."
+  },
+  {
+    "id": "P058",
+    "name": "Family Inn Resort",
+    "archetype": "family",
+    "type": "hotel",
+    "city": "Tezpur",
+    "state": "Assam",
+    "locality": "Mission Chariali",
+    "star_rating": 2,
+    "price_per_night_inr": 1200,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "elevator",
+      "laundry",
+      "parking",
+      "pool",
+      "power_backup",
+      "restaurant",
+      "room_service",
+      "wifi"
+    ],
+    "policies": [
+      "unmarried_couples_allowed"
+    ],
+    "signals": {
+      "avg_rating": 3.9,
+      "review_count": 484,
+      "quietness": 3.4,
+      "distance_center_km": 3.9
+    },
+    "blurb": "Hotel in Mission Chariali, Tezpur. Step-free access from the car park. Large rooms with space for an extra bed. Good for families with children or elderly parents."
+  },
+  {
+    "id": "P059",
+    "name": "Waterfront House",
+    "archetype": "riverside",
+    "type": "resort",
+    "city": "Tezpur",
+    "state": "Assam",
+    "locality": "Mission Chariali",
+    "star_rating": 4,
+    "price_per_night_inr": 8200,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "airport_shuttle",
+      "bar",
+      "garden",
+      "gym",
+      "parking",
+      "pool",
+      "restaurant",
+      "room_service",
+      "spa",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "pets_allowed",
+      "unmarried_couples_allowed"
+    ],
+    "signals": {
+      "avg_rating": 4.4,
+      "review_count": 476,
+      "quietness": 4.0,
+      "distance_center_km": 2.7
+    },
+    "blurb": "Hotel in Mission Chariali, Tezpur. Spacious grounds, slower pace. River-facing rooms and an evening terrace. Good for anniversaries, slow weekends, guests who want a view. Pets are welcome."
+  },
+  {
+    "id": "P060",
+    "name": "Comfort House",
+    "archetype": "family",
+    "type": "serviced_apartment",
+    "city": "Tezpur",
+    "state": "Assam",
+    "locality": "Mission Chariali",
+    "star_rating": 2,
+    "price_per_night_inr": 700,
+    "max_occupancy": 3,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "elevator",
+      "kitchenette",
+      "laundry",
+      "parking",
+      "power_backup",
+      "restaurant",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "unmarried_couples_allowed",
+      "wheelchair_accessible"
+    ],
+    "signals": {
+      "avg_rating": 4.3,
+      "review_count": 279,
+      "quietness": 3.5,
+      "distance_center_km": 5.4
+    },
+    "blurb": "Hotel in Mission Chariali, Tezpur. Ground-floor rooms available on request. Large rooms with space for an extra bed. Good for families with children or elderly parents."
+  },
+  {
+    "id": "P061",
+    "name": "Old House Inn",
+    "archetype": "quiet_heritage",
+    "type": "guesthouse",
+    "city": "Sivasagar",
+    "state": "Assam",
+    "locality": "Joysagar",
+    "star_rating": 3,
+    "price_per_night_inr": 2000,
+    "max_occupancy": 4,
+    "is_available": true,
+    "amenities": [
+      "breakfast_included",
+      "garden",
+      "parking",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted"
+    ],
+    "signals": {
+      "avg_rating": 4.7,
+      "review_count": 65,
+      "quietness": 4.7,
+      "distance_center_km": 11.2
+    },
+    "blurb": "Homestay in Joysagar, Sivasagar. Unhurried, low-rise, well away from traffic. Old teak interiors and a shaded courtyard. Good for older travellers, couples, anyone who sleeps lightly."
+  },
+  {
+    "id": "P062",
+    "name": "Plaza Inn",
+    "archetype": "central_business",
+    "type": "hotel",
+    "city": "Sivasagar",
+    "state": "Assam",
+    "locality": "Joysagar",
+    "star_rating": 3,
+    "price_per_night_inr": 2550,
+    "max_occupancy": 3,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "elevator",
+      "front_desk_24h",
+      "laundry",
+      "parking",
+      "restaurant",
+      "wifi",
+      "workspace"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "unmarried_couples_allowed"
+    ],
+    "signals": {
+      "avg_rating": 4.4,
+      "review_count": 520,
+      "quietness": 2.9,
+      "distance_center_km": 10.2
+    },
+    "blurb": "Hotel in Joysagar, Sivasagar. Walking distance to offices, banks and the main market. Efficient rather than charming. Good for business travellers and short work trips."
+  },
+  {
+    "id": "P063",
+    "name": "Central Hotel",
+    "archetype": "central_business",
+    "type": "hotel",
+    "city": "Sivasagar",
+    "state": "Assam",
+    "locality": "Joysagar",
+    "star_rating": 3,
+    "price_per_night_inr": 3200,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "banquet_hall",
+      "bar",
+      "elevator",
+      "front_desk_24h",
+      "gym",
+      "laundry",
+      "parking",
+      "restaurant",
+      "wifi",
+      "workspace"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "unmarried_couples_allowed"
+    ],
+    "signals": {
+      "avg_rating": 4.0,
+      "review_count": 37,
+      "quietness": 2.9,
+      "distance_center_km": 7.8
+    },
+    "blurb": "Hotel in Joysagar, Sivasagar. Street noise is noticeable on lower floors. In the middle of the commercial district. Good for business travellers and short work trips."
+  },
+  {
+    "id": "P064",
+    "name": "Kalita Villa Resort",
+    "archetype": "quiet_heritage",
+    "type": "homestay",
+    "city": "Sivasagar",
+    "state": "Assam",
+    "locality": "Joysagar",
+    "star_rating": 3,
+    "price_per_night_inr": 2600,
+    "max_occupancy": 4,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "breakfast_included",
+      "garden",
+      "parking",
+      "restaurant",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "wheelchair_accessible"
+    ],
+    "signals": {
+      "avg_rating": 4.1,
+      "review_count": 583,
+      "quietness": 4.3,
+      "distance_center_km": 0.5
+    },
+    "blurb": "Homestay in Joysagar, Sivasagar. Suits guests who want calm over convenience. Unhurried, low-rise, well away from traffic. Good for older travellers, couples, anyone who sleeps lightly."
+  },
+  {
+    "id": "P065",
+    "name": "Kalita Villa Inn",
+    "archetype": "quiet_heritage",
+    "type": "homestay",
+    "city": "Sivasagar",
+    "state": "Assam",
+    "locality": "Joysagar",
+    "star_rating": 2,
+    "price_per_night_inr": 1050,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "breakfast_included",
+      "garden",
+      "parking",
+      "wifi"
+    ],
+    "policies": [],
+    "signals": {
+      "avg_rating": 4.8,
+      "review_count": 618,
+      "quietness": 4.7,
+      "distance_center_km": 7.6
+    },
+    "blurb": "Homestay in Joysagar, Sivasagar. Old teak interiors and a shaded courtyard. Restored family home on a quiet lane. Good for older travellers, couples, anyone who sleeps lightly."
+  },
+  {
+    "id": "P066",
+    "name": "Metro Inn",
+    "archetype": "central_business",
+    "type": "hotel",
+    "city": "Sivasagar",
+    "state": "Assam",
+    "locality": "Joysagar",
+    "star_rating": 3,
+    "price_per_night_inr": 3250,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "elevator",
+      "front_desk_24h",
+      "parking",
+      "restaurant",
+      "wifi",
+      "workspace"
+    ],
+    "policies": [
+      "pets_allowed",
+      "veg_only_kitchen"
+    ],
+    "signals": {
+      "avg_rating": 4.2,
+      "review_count": 317,
+      "quietness": 2.8,
+      "distance_center_km": 11.4
+    },
+    "blurb": "Hotel in Joysagar, Sivasagar. Walking distance to offices, banks and the main market. Street noise is noticeable on lower floors. Good for business travellers and short work trips. Pure vegetarian kitchen. Pets are welcome."
+  },
+  {
+    "id": "P067",
+    "name": "Central Retreat",
+    "archetype": "central_business",
+    "type": "hotel",
+    "city": "Sivasagar",
+    "state": "Assam",
+    "locality": "AT Road",
+    "star_rating": 4,
+    "price_per_night_inr": 11850,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "elevator",
+      "front_desk_24h",
+      "laundry",
+      "parking",
+      "restaurant",
+      "wifi",
+      "workspace"
+    ],
+    "policies": [
+      "local_id_accepted"
+    ],
+    "signals": {
+      "avg_rating": 3.9,
+      "review_count": 179,
+      "quietness": 2.7,
+      "distance_center_km": 10.2
+    },
+    "blurb": "Hotel in AT Road, Sivasagar. Efficient rather than charming. Street noise is noticeable on lower floors. Good for business travellers and short work trips."
+  },
+  {
+    "id": "P068",
+    "name": "Plaza Stay",
+    "archetype": "central_business",
+    "type": "hotel",
+    "city": "Sivasagar",
+    "state": "Assam",
+    "locality": "AT Road",
+    "star_rating": 3,
+    "price_per_night_inr": 2650,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "elevator",
+      "front_desk_24h",
+      "parking",
+      "restaurant",
+      "wifi",
+      "workspace"
+    ],
+    "policies": [
+      "local_id_accepted"
+    ],
+    "signals": {
+      "avg_rating": 4.2,
+      "review_count": 32,
+      "quietness": 3.2,
+      "distance_center_km": 8.9
+    },
+    "blurb": "Hotel in AT Road, Sivasagar. Street noise is noticeable on lower floors. In the middle of the commercial district. Good for business travellers and short work trips."
+  },
+  {
+    "id": "P069",
+    "name": "Baruah Bhawan Lodge",
+    "archetype": "quiet_heritage",
+    "type": "homestay",
+    "city": "Sivasagar",
+    "state": "Assam",
+    "locality": "AT Road",
+    "star_rating": 3,
+    "price_per_night_inr": 1850,
+    "max_occupancy": 2,
+    "is_available": true,
+    "amenities": [
+      "breakfast_included",
+      "garden",
+      "parking",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "unmarried_couples_allowed",
+      "wheelchair_accessible"
+    ],
+    "signals": {
+      "avg_rating": 4.3,
+      "review_count": 405,
+      "quietness": 4.8,
+      "distance_center_km": 9.4
+    },
+    "blurb": "Homestay in AT Road, Sivasagar. Unhurried, low-rise, well away from traffic. Old teak interiors and a shaded courtyard. Good for older travellers, couples, anyone who sleeps lightly."
+  },
+  {
+    "id": "P070",
+    "name": "Puratan Stay",
+    "archetype": "quiet_heritage",
+    "type": "guesthouse",
+    "city": "Sivasagar",
+    "state": "Assam",
+    "locality": "AT Road",
+    "star_rating": 3,
+    "price_per_night_inr": 3900,
+    "max_occupancy": 3,
+    "is_available": true,
+    "amenities": [
+      "air_conditioning",
+      "breakfast_included",
+      "garden",
+      "parking",
+      "wifi"
+    ],
+    "policies": [
+      "local_id_accepted",
+      "pets_allowed",
+      "wheelchair_accessible"
+    ],
+    "signals": {
+      "avg_rating": 4.5,
+      "review_count": 575,
+      "quietness": 4.6,
+      "distance_center_km": 7.1
+    },
+    "blurb": "Homestay in AT Road, Sivasagar. Restored family home on a quiet lane. Unhurried, low-rise, well away from traffic. Good for older travellers, couples, anyone who sleeps lightly. Pets are welcome."
+  }
+]

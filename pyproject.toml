@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hotel-recsys"
+version = "0.1.0"
+description = "Chat-based hotel property recommender for Assam, India"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.optional-dependencies]
+# Split out so the test suite and the offline demo install with neither an
+# API SDK nor a 130MB model download.
+llm = ["google-genai>=1.0.0"]
+embeddings = ["sentence-transformers>=3.0.0"]
+dev = ["pytest>=8.0.0", "ruff>=0.6.0"]
+
+[project.scripts]
+hotel-recsys = "hotel_recsys.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-v --tb=short"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
